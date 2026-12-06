@@ -1,0 +1,26 @@
+{
+  "name": "vanilla-share-copy-toast",
+  "version": "1.0.0",
+  "description": "Zero-dependency vanilla JS Web Share API + Clipboard copy helper with accessible aria-live toast notifications.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "web-share-api",
+    "clipboard",
+    "toast",
+    "vanilla-js",
+    "a11y",
+    "aria-live",
+    "zero-dependency"
+  ],
+  "author": "Sangwoo Park <dopabrain.com>",
+  "license": "MIT",
+  "homepage": "https://dopabrain.com/vanilla-share-copy-toast/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/swp1234/vanilla-share-copy-toast.git"
+  }
+}
